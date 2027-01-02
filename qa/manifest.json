@@ -1,0 +1,128 @@
+{
+  "sprint": "V7_CHARACTER_ART_AND_EVOLUTION_BENCHMARK",
+  "ownerApprovedDesigns": 0,
+  "sculptedV7HeroModels": [
+    {
+      "file": "rill-juvenile.glb",
+      "sizeBytes": 13613024,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-tideform.glb",
+      "sizeBytes": 16883952,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-skyform.glb",
+      "sizeBytes": 17201404,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-swiftform.glb",
+      "sizeBytes": 12861220,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-titanform.glb",
+      "sizeBytes": 18450824,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-guardianform.glb",
+      "sizeBytes": 13574112,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-harmonyform.glb",
+      "sizeBytes": 12308324,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-swim-swim.glb",
+      "sizeBytes": 8769860,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-swim-power.glb",
+      "sizeBytes": 9281880,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-power-power.glb",
+      "sizeBytes": 10255932,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    },
+    {
+      "file": "rill-power-swim.glb",
+      "sizeBytes": 9764264,
+      "status": "V7 Sculpted Hero \u00b7 Pending Owner Review"
+    }
+  ],
+  "provisionalRillSecondaryCombinations": 32,
+  "deferredFamilies": [
+    "sprig",
+    "tuff"
+  ],
+  "artifacts": [
+    {
+      "file": "v7-juvenile-v5-v6-v7-comparison.jpg",
+      "sizeBytes": 226899
+    },
+    {
+      "file": "v7-reference-vs-actual-models.jpg",
+      "sizeBytes": 551221
+    },
+    {
+      "file": "v7-six-primary-branches.jpg",
+      "sizeBytes": 366498
+    },
+    {
+      "file": "v7-black-silhouette-lineup.jpg",
+      "sizeBytes": 212083
+    },
+    {
+      "file": "v7-neutral-clay-lineup.jpg",
+      "sizeBytes": 227903
+    },
+    {
+      "file": "v7-facial-closeups-and-expressions.jpg",
+      "sizeBytes": 380250
+    },
+    {
+      "file": "v7-orthographic-turnarounds.jpg",
+      "sizeBytes": 672178
+    },
+    {
+      "file": "v7-four-mature-benchmarks.jpg",
+      "sizeBytes": 421255
+    },
+    {
+      "file": "v7-five-stage-maturation-matrix.jpg",
+      "sizeBytes": 382669
+    },
+    {
+      "file": "v7-animation-and-deformation.jpg",
+      "sizeBytes": 214764
+    },
+    {
+      "file": "v7-studio-desktop-and-mobile.jpg",
+      "sizeBytes": 497980
+    },
+    {
+      "file": "v7-animation-preview.mp4",
+      "sizeBytes": 1225972
+    },
+    {
+      "file": "qa-report.json",
+      "sizeBytes": 15195
+    },
+    {
+      "file": "manifest.json",
+      "sizeBytes": 3178
+    },
+    {
+      "file": "health.txt",
+      "sizeBytes": 219
+    }
+  ]
+}

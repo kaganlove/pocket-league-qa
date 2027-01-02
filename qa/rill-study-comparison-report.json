@@ -1,0 +1,115 @@
+{
+  "project": "Pocket League — Original V7 vs. Supplied Rill 3D Study Comparison QA",
+  "branch": "rill-study-comparison",
+  "commitHash": "5c4577a",
+  "v7BaselineTag": "v7-baseline (4ca6d67)",
+  "timestamp": "2026-12-31T08:56:52.523Z",
+  "overallTechnicalStatus": "PASS",
+  "checks": {
+    "zeroRuntimeErrors": true,
+    "defaultIsOriginalV7": true,
+    "swimSwimStaysDistinctV7": true,
+    "powerSwimPre100StaysV7": true,
+    "cocoonConcealsSwap": true,
+    "otherFamiliesPreserved": true,
+    "zeroLeakedMixersAfter16RapidSwitches": true,
+    "mobile412x915ZeroOverflow": true
+  },
+  "performanceMeasured": {
+    "environment": "Headless Chromium (ANGLE WebGL 2.0 on Windows RTX 5080 workstation) + Android Pixel 7 412x915 viewport/touch emulation",
+    "untestedHardwareDisclosure": "Physical Android phone GPU timing was not measured directly on-device during automated CI; Android metrics below come from 412x915 DPR-2 Chromium mobile emulation and live HTTPS URL is deployed for direct physical phone review.",
+    "metrics": {
+      "desktopLite": {
+        "tideform": {
+          "activeSource": "rill_study",
+          "studyTier": "lite",
+          "loadMs": 18.7,
+          "fps": 60,
+          "activeStudyMixers": 1,
+          "azimuth": 41.3
+        }
+      },
+      "desktopHighDetail": {
+        "juvenile": {
+          "activeSource": "rill_study",
+          "studyTier": "high",
+          "loadMs": 30.2,
+          "fps": 60,
+          "activeStudyMixers": 1,
+          "azimuth": 41.3
+        },
+        "swim_power": {
+          "activeSource": "rill_study",
+          "studyTier": "high",
+          "loadMs": 38,
+          "fps": 60,
+          "activeStudyMixers": 1,
+          "azimuth": 41.3
+        },
+        "power_swim": {
+          "activeSource": "rill_study",
+          "studyTier": "high",
+          "loadMs": 35.5,
+          "fps": 60,
+          "activeStudyMixers": 1,
+          "azimuth": 41.3
+        }
+      },
+      "desktopDualCompare": {
+        "juvenile": {
+          "v7LoadMs": 615.6,
+          "studyLiteLoadMs": 28.8,
+          "fps": 60
+        },
+        "tideform": {
+          "v7LoadMs": 619.7,
+          "studyLiteLoadMs": 32.9,
+          "fps": 60
+        },
+        "swim_power": {
+          "v7LoadMs": 63.6,
+          "studyLiteLoadMs": 14.1,
+          "fps": 60
+        },
+        "power_swim": {
+          "v7LoadMs": 70.1,
+          "studyLiteLoadMs": 18.5,
+          "fps": 60
+        }
+      },
+      "androidEmulatedLite": {
+        "study_juvenile": {
+          "loadMs": 22.8,
+          "fps": 60
+        },
+        "v7_vs_study_swim_power": {
+          "loadMs": 17.2,
+          "fps": 60
+        }
+      }
+    }
+  },
+  "animationCoverageAndGaps": {
+    "suppliedStudyNativeClips": [
+      "Idle (4.0s loop: breathing, gill fan waves, 4-bone tail wave, natural blinks)",
+      "Curious (3.0s loop: expressive head tilt, asymmetric gill flare, blinks)",
+      "Paddle (2.0s loop: labeled as \"Paddle (In-Place Swim Test)\")",
+      "EvolvePower (4.0s clamped one-shot demo on Rill-Tideform.glb when manual slider is disconnected)",
+      "Blink Check (post-mixer Blink shape-key close-open override curve without disturbing Power)",
+      "Neutral Pose (symmetric 18-joint bind pose for 1:1 anatomical/clay/silhouette comparison)"
+    ],
+    "suppliedStudyPendingClips": [
+      "Happy Expression (plays Idle on Study; full clip active on Original V7)",
+      "Content Smile (plays Idle on Study; full clip active on Original V7)",
+      "Tired / Sleepy (plays Idle on Study; full clip active on Original V7)",
+      "Locomotion / Walk (plays Idle on Study; full clip active on Original V7)",
+      "Rest / Sleep (plays Idle on Study; full clip active on Original V7)"
+    ],
+    "geometryCoverageBoundaries": [
+      "Rill-Juvenile.glb -> Juvenile Rill (36,752 Lite / 161,032 High triangles, 18 joints)",
+      "Rill-Tideform.glb -> 0% Tideform (Power=0) and 0%-100% Swim/Power (52,444 Lite / 216,304 High triangles, 18 joints, Power morph across all 5 meshes)",
+      "Rill-Power-Swim.glb -> 100% Mature Power/Swim endpoint ONLY (63,528 Lite / 238,406 High triangles, 18 joints; pre-100% Power/Swim and 0% Titanform remain on Original V7)",
+      "Swim/Swim (>0%), Skyform, Swiftform, Guardianform, Harmonyform, and other hybrids remain on Original V7 with explicit source badges."
+    ]
+  }
+}

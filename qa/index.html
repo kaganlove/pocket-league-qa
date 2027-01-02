@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pocket League V7 — Character Art Production &amp; Evolution Differentiation QA Portal</title>
+  <style>
+    :root {
+      --bg: #f4f0e8;
+      --card: #ffffff;
+      --header: #171d27;
+      --text: #1c222e;
+      --muted: #5a6372;
+      --border: #d6cfc2;
+      --green: #1f7a5c;
+      --amber: #b06218;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: var(--header);
+      color: #f8f6f0;
+      padding: 20px 24px;
+      border-bottom: 3px solid var(--green);
+    }
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 20px 16px 52px;
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      font-size: 0.82rem;
+    }
+    .pill {
+      background: #273142;
+      border: 1px solid #3e4d66;
+      color: #e5edf8;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .pill.gate {
+      background: #6c4312;
+      border-color: #b5772a;
+      color: #fff3df;
+    }
+    .pill.pass {
+      background: #1a5c44;
+      border-color: #36936e;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 24px;
+    }
+    .btn {
+      background: var(--green);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn.secondary {
+      background: #ffffff;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+    }
+    h2 { margin: 0 0 6px; font-size: 1.16rem; }
+    .sub { color: var(--muted); font-size: 0.88rem; margin: 0 0 14px; }
+    .sheet-img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .render-tile {
+      background: #faf8f3;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .render-tile img, .render-tile video {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid #e2dcd0;
+      display: block;
+    }
+    .render-tile strong { display: block; margin-top: 8px; font-size: 0.88rem; }
+    .render-tile span { font-size: 0.78rem; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid #ebe6dc; vertical-align: top; }
+    th { background: #f8f5ee; font-weight: 700; }
+    @media (max-width: 860px) {
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="max-width:1460px;margin:0 auto;">
+      <h1 style="margin:0;font-size:1.42rem;">POCKET LEAGUE V7 · CHARACTER ART PRODUCTION &amp; EVOLUTION DIFFERENTIATION QA PORTAL</h1>
+      <p style="margin:4px 0 0;color:#b9c5d8;font-size:0.89rem;">
+        11 Sculpted Rill V7 Heroes: Domed Expressive Juvenile (4 Emotions), 6 Differentiated Primary Silhouettes &amp; 4 Continuous 0%–100% Mature Benchmarks (Swim/Swim, Swim/Power, Power/Power, Power/Swim)
+      </p>
+      <div class="meta-bar">
+        <span class="pill">Build ID: pl-v7-rill-1c7a806</span>
+        <span class="pill">V7 Commit: 1c7a806</span>
+        <span class="pill">V6 Baseline Tag: 41180e7</span>
+        <span class="pill pass">Math &amp; Reachability: 12/12 Tests · 36/36 Outcomes</span>
+        <span class="pill gate">Artistic Gate: AWAITING_OWNER_V7_REVIEW (0 Approved)</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="cta-row">
+      <a class="btn" href="../index.html">Launch V7 Studio (V7 Default) →</a>
+      <a class="btn" style="background:#155e63;" href="../index.html?m=f&f=rill&st=juvenile&fp=swim&fs=power&p=0&v=natural&cmp=v7_study&anim=neutral">Compare V7 vs. Study: Juvenile →</a>
+      <a class="btn" style="background:#155e63;" href="../index.html?m=f&f=rill&st=primary_adult&fp=swim&fs=power&p=0&v=natural&cmp=v7_study&anim=neutral">Compare V7 vs. Study: Tideform (0%) →</a>
+      <a class="btn" style="background:#155e63;" href="../index.html?m=f&f=rill&st=mature_adult&fp=swim&fs=power&p=100&v=natural&cmp=v7_study&anim=neutral">Compare V7 vs. Study: Swim/Power (100%) →</a>
+      <a class="btn" style="background:#155e63;" href="../index.html?m=f&f=rill&st=mature_adult&fp=power&fs=swim&p=100&v=natural&cmp=v7_study&anim=neutral">Compare V7 vs. Study: Power/Swim (100%) →</a>
+      <a class="btn secondary" href="../index.html?m=f&f=rill&st=juvenile&fp=swim&fs=power&p=0&v=natural&src=study&tier=high&anim=curious">Study High-Detail (161k–238k tris)</a>
+      <a class="btn secondary" href="./rill-study-comparison-report.json">rill-study-comparison-report.json</a>
+      <a class="btn secondary" href="./qa-report.json">12. qa-report.json</a>
+      <a class="btn secondary" href="./manifest.json">12. manifest.json</a>
+      <a class="btn secondary" href="./health.txt">health.txt</a>
+    </div>
+
+    <section class="section-card" style="border:2px solid #155e63;">
+      <h2>Opt-In Comparison: Original V7 vs. Supplied Blender 4.3 Rill Study (Branch: rill-study-comparison)</h2>
+      <p class="sub">Original V7 remains the default on load. The supplied 18-joint skinned GLBs (Lite 37k–64k tris &amp; High-Detail 161k–238k tris, native COLOR_0 vertex colors, Idle/Curious/Paddle/EvolvePower clips, and 5-mesh Power + Blink shape keys) are available via one-tap side-by-side comparison.</p>
+      <div style="margin-bottom:16px;">
+        <a href="./rill-study-vs-v7-color-clay-silhouette.jpg" target="_blank">
+          <img class="sheet-img" src="./rill-study-vs-v7-color-clay-silhouette.jpg" alt="Original V7 vs Supplied Rill Study in Color, Clay, and Silhouette" />
+        </a>
+      </div>
+      <div style="margin-bottom:16px;">
+        <a href="./rill-study-vs-v7-front-side-3q-views.jpg" target="_blank">
+          <img class="sheet-img" src="./rill-study-vs-v7-front-side-3q-views.jpg" alt="Original V7 vs Supplied Rill Study Front, Side, and 3/4 Views" />
+        </a>
+      </div>
+      <div style="margin-bottom:16px;">
+        <a href="./rill-study-swim-power-scrub-and-motion.jpg" target="_blank">
+          <img class="sheet-img" src="./rill-study-swim-power-scrub-and-motion.jpg" alt="Supplied Rill Study Swim/Power 0-100% Scrubbing and Motion" />
+        </a>
+      </div>
+      <div class="grid-2" style="align-items:center;">
+        <div class="render-tile">
+          <strong>Unlabeled 96 px Mature Hybrid Silhouette Test (Supplied Rill Study)</strong>
+          <span>Exact 1:1 96×96 px silhouettes without labels (Swim/Power vs. Power/Swim):</span>
+          <div style="margin-top:10px;padding:10px;background:#f3efe6;border-radius:6px;display:inline-block;">
+            <img src="./rill-study-96px-hybrid-silhouettes-unlabeled.png" style="width:196px;height:96px;border:none;" alt="" />
+          </div>
+        </div>
+        <div class="render-tile">
+          <strong>Unlabeled 96 px Mature Hybrid Silhouette Test (Original V7)</strong>
+          <span>Exact 1:1 96×96 px silhouettes without labels (Swim/Power vs. Power/Swim):</span>
+          <div style="margin-top:10px;padding:10px;background:#f3efe6;border-radius:6px;display:inline-block;">
+            <img src="./v7-96px-hybrid-silhouettes-unlabeled.png" style="width:196px;height:96px;border:none;" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>12A. Technical QA Assessment (Reported Separately from Artistic Assessment)</h2>
+      <p class="sub">Automated verification of GLB binary integrity, WebGL shaders, camera framing, scrub angle preservation, animation deformation, and evolution math.</p>
+      <table>
+        <thead>
+          <tr><th>Technical Validation Dimension</th><th>Status</th><th>Measured Evidence</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. Model Load & Binary Asset Integrity (11 Sculpted V7 GLBs + V5/V6 Baselines)</strong></td><td style="font-weight:700;color:#1f7a5c;white-space:nowrap;">PASS</td><td>11/11 V7 sculpted GLBs + V5/V6 archived baselines loaded with 0 console errors and 0 HTTP failures.</td></tr><tr><td><strong>2. WebGL Shaders & Inspection Modes (2K Subsurface Soft-Matte, Clay, 100% Unlit Silhouette)</strong></td><td style="font-weight:700;color:#1f7a5c;white-space:nowrap;">PASS</td><td>2048x2048 Subsurface-Tinted Soft-Matte PBR (roughness 0.76-0.85), Neutral Clay, Wireframe, and True 100% Unlit Solid Black Silhouette verified across all 11 V7 forms.</td></tr><tr><td><strong>3. Camera Auto-Reframing, Concept-Split ResizeObserver & Maturation Scrub Angle Preservation</strong></td><td style="font-weight:700;color:#1f7a5c;white-space:nowrap;">PASS</td><td>Auto-reframe on creature/stage/preset verified; maturation scrubbing 0%->25%->50%->75%->100% preserved custom orbited azimuth (-66.37 deg) with 0.330 deg drift (<0.5 deg); Concept-vs-3D split ResizeObserver + Primary->Mature (0% vs 100%) + Android 412x915 (0px overflow) verified.</td></tr><tr><td><strong>4. Geometry, 2048×2048 UV/Raycast-AO Maps, 11 Shape Keys & Canonical World Scale</strong></td><td style="font-weight:700;color:#1f7a5c;white-space:nowrap;">PASS</td><td>All 11 V7 GLBs embed 2048x2048 UV Albedo + Raycast-AO + ORM maps, 1024x1024 layered catchlight irises, 11 shape keys (6 branch morphs + 5 facial emotions), zeroed default morph weights, and Juvenile canonical height (0.51m standing / 0.74m full tail-tip bbox).</td></tr><tr><td><strong>5. Skeletal Animation, 5 Facial Emotions & 50% Mid-Morph Deformation</strong></td><td style="font-weight:700;color:#1f7a5c;white-space:nowrap;">PASS</td><td>Verified Idle, Smooth Blink, Happy, Curious, Content, Tired expressions + 50% intermediate secondary morph animated locomotion on Swim/Power & Power/Swim + 1225972-byte MP4.</td></tr><tr><td><strong>6. Evolution Mathematics & 36-Combination Ordered Reachability</strong></td><td style="font-weight:700;color:#1f7a5c;white-space:nowrap;">PASS</td><td>12/12 Vitest evolution unit tests passed; all 36/36 ordered primary/secondary combinations remain deterministically reachable under 20 juvenile + 40 adult point budgets.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-card">
+      <h2>12B. Candid Artistic Self-Review &amp; Owner Approval Gate (0 Approved Pending Review)</h2>
+      <p class="sub">Evaluated visually against the supplied V6 concept artwork. Technical pass status does NOT constitute artistic sign-off.</p>
+      <div class="grid-2">
+        <div class="render-tile">
+          <strong style="margin-top:0;color:#1f7a5c;">V7 Artistic Improvements Verified in 3D</strong>
+          <ul style="margin:8px 0 0;padding-left:18px;font-size:0.84rem;color:#2c3340;">
+            <li style="margin-bottom:7px;">Rill Juvenile Hero Appeal: Higher rounded forehead dome (`crown_dome_boost`), fuller cheeks, recessed almond eye sockets with soft upper/lower eyelid folds, 1024x1024 layered sapphire-cerulean catchlight irises, 4 distinct emotion morphs (Happy, Curious, Content, Tired), organically tapered shoulder-to-paw limbs with concave-scalloped interdigital toe webbing, 42-degree swept veined petal gills, and a seamlessly fused 3D S-curved crescent fin tail.</li><li style="margin-bottom:7px;">Six Clearly Differentiated Primary Silhouettes: Tideform (low horizontal swimmer with wrist-faired fan flippers), Skyform (2.33m 3-tier petal-feather wingspan), Swiftform (lean cursorial quadruped with spring-loaded hindlegs), Titanform (broad upright nonhuman amphibian brawler with continuous throat-to-belly plastron), Guardianform (low wide moss-and-bronze scuted dome), and Harmonyform (poised quadrupedal lotus-fawn with 7-plume peony tail) are each immediately distinguishable as flat black silhouettes.</li><li style="margin-bottom:7px;">Four Sculpted Mature Benchmarks with 5+ Region Continuous Maturation: Swim/Swim (2.56m elongated pelagic tail + twin aqua crown horns + expanded dorsal sail + lateral keels), Swim/Power (deepened horizontal swimmer chest + stout 4-clawed paws + overlapping copper-bronze shoulder/forearm/spine scales), Power/Power (1.24m colossus mass + triple amber-tipped mineral crown + enlarged obsidian scutes), and Power/Swim (nonhuman storm-teal upright frame + wide webbed seafoam hands + tall aquatic rudder tail) each transform silhouette, proportions, and dual 2048x2048 textures smoothly across 0%, 25%, 50%, 75%, and 100%.</li>
+          </ul>
+        </div>
+        <div class="render-tile">
+          <strong style="margin-top:0;color:#b06218;">Candid Remaining Limitations &amp; Provisional Boundaries</strong>
+          <ul style="margin:8px 0 0;padding-left:18px;font-size:0.84rem;color:#2c3340;">
+            <li style="margin-bottom:7px;">Procedural/Cage Sculpt Fidelity vs. Hand-Brushed ZBrush Micro-Sculpting: While V7 eliminates V6 flat heads, tube limbs, and seam steps using OpenVDB fusion, corrective smoothing, and Catmull-Clark botanical cages, fine organic micro-asymmetry (such as hand-carved skin creases around individual toe knuckles, subtle mouth-corner dimples at extreme smile angles, and irregular hand-painted scale wear) remains slightly cleaner/more symmetrical than a manually brushed ZBrush figurine.</li><li style="margin-bottom:7px;">Remaining 32 Secondary Combinations Are Labeled Provisional Morph Previews: Only the 4 V7 mature hero benchmarks (Swim/Swim, Swim/Power, Power/Power, Power/Swim) have dedicated sculpted 100% hero endpoints and baked 2048x2048 secondary textures; the other 32 Rill matrix outcomes are transparently badged as "Provisional Morph Preview" pending owner sign-off on the V7 benchmark.</li><li style="margin-bottom:7px;">11-Bone Studio Evaluation Rig vs. Full Production IK/Spline Rig: The 11-bone skeletal rig + 11 blendshapes cleanly evaluates idle breathing, head tilts, 5 facial expressions, wing beats, and basic walk cycles without detached parts, whereas full game locomotion will benefit from multi-bone spline tail chains, IK foot planting, and individual finger curl bones.</li><li style="margin-bottom:7px;">Scope Discipline Maintained: Sprig, Tuff, the remaining 108-form roster, and gameplay systems remain untouched pending Owner review of the V7 Rill benchmark.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>1. V5 vs. V6 vs. V7 Juvenile Comparison &amp; Clay-First Iteration Audit</h2>
+      <p class="sub">Archived V5 and V6 .glb models rendered under identical WebGL lighting beside V7 Live WebGL, V7 Blender Cycles, V7 Clay Passes 1–3, and the supplied reference.</p>
+      <a href="./v7-juvenile-v5-v6-v7-comparison.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-juvenile-v5-v6-v7-comparison.jpg" alt="V5 vs V6 vs V7 Juvenile Comparison" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>2. Supplied Reference vs. V7 Actual 3D Models (Blender Cycles &amp; Deployed WebGL)</h2>
+      <p class="sub">Comparable apparent scale and matched Front-Left 3/4 orientation across Rill Juvenile, Tideform, Swim/Power, Titanform, and Power/Swim.</p>
+      <a href="./v7-reference-vs-actual-models.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-reference-vs-actual-models.jpg" alt="Supplied Reference vs V7 Actual 3D Models" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>3. All Six Primary Evolution Branches at Consistent Apparent Scale</h2>
+      <p class="sub">Tideform, Skyform, Swiftform, Titanform, Guardianform, and Harmonyform compared directly against the supplied 6-branch reference sheet.</p>
+      <a href="./v7-six-primary-branches.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-six-primary-branches.jpg" alt="V7 Six Primary Branches" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>4. True 100% Unlit Solid Black Silhouette Lineup (All 11 Sculpted V7 Forms)</h2>
+      <p class="sub">Flat unlit #111318 silhouettes verifying immediate branch and mature specialization recognition without color or shading.</p>
+      <a href="./v7-black-silhouette-lineup.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-black-silhouette-lineup.jpg" alt="V7 Black Silhouette Lineup" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>5. Neutral-Clay Character Lineup (All 11 Sculpted V7 Forms)</h2>
+      <p class="sub">Matte sculptor clay renders revealing pure 3D volume, joint transitions, eyelid folds, concave toe webbing, and secondary growths.</p>
+      <a href="./v7-neutral-clay-lineup.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-neutral-clay-lineup.jpg" alt="V7 Neutral Clay Lineup" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>6. High-Resolution Facial Close-Ups, Four Juvenile Emotions &amp; Anatomical Details</h2>
+      <p class="sub">Socketed eyes with sculpted upper/lower eyelids, 1024×1024 layered catchlight irises, Happiness / Curiosity / Contentment / Tiredness expressions, veined gills, webbed paws, and crescent tail.</p>
+      <a href="./v7-facial-closeups-and-expressions.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-facial-closeups-and-expressions.jpg" alt="V7 Facial Closeups and Expressions" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>7. Front, Side, Rear, and Three-Quarter Turnarounds (All 11 Sculpted V7 Forms)</h2>
+      <a href="./v7-orthographic-turnarounds.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-orthographic-turnarounds.jpg" alt="V7 Orthographic Turnarounds" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>8. Four Mature Benchmark Specializations (Swim/Swim, Swim/Power, Power/Power, Power/Swim)</h2>
+      <p class="sub">0% Primary Adult beside 100% Mature Hero Endpoint across both Blender Cycles and Live Three.js WebGL.</p>
+      <a href="./v7-four-mature-benchmarks.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-four-mature-benchmarks.jpg" alt="V7 Four Mature Benchmarks" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>9. All Five Intermediate Maturation Stages (0% · 25% · 50% · 75% · 100%) for Each Benchmark</h2>
+      <p class="sub">Continuous 5+ region silhouette metamorphosis, emerging secondary anatomy, and 2048×2048 dual-texture cross-fading across all four V7 benchmarks.</p>
+      <a href="./v7-five-stage-maturation-matrix.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-five-stage-maturation-matrix.jpg" alt="V7 Five Stage Maturation Matrix" />
+      </a>
+    </section>
+
+    <section class="section-card">
+      <h2>10. Animation, Facial Expressions &amp; 50% Mid-Morph Deformation Demonstrations</h2>
+      <div style="margin-bottom:16px;">
+        <a href="./v7-animation-and-deformation.jpg" target="_blank">
+          <img class="sheet-img" src="./v7-animation-and-deformation.jpg" alt="V7 Animation and Deformation" />
+        </a>
+      </div>
+      <div class="grid-2">
+        <div class="render-tile">
+          <video controls autoplay loop muted playsinline src="./v7-animation-preview.mp4"></video>
+          <strong>Live WebGL Expression &amp; Locomotion Capture (v7-animation-preview.mp4)</strong>
+          <span>Demonstrates Happy, Curious, Content, Tired expressions and skeletal locomotion in Three.js.</span>
+        </div>
+        <div class="render-tile">
+          <a href="./v6-reference-vs-actual-benchmark.jpg" target="_blank">
+            <img src="./v6-reference-vs-actual-benchmark.jpg" alt="Archived V6 Baseline Reference" />
+          </a>
+          <strong>Archived V6 Baseline Comparison (Tag v6-baseline · 41180e7)</strong>
+          <span>Preserved for direct V6-to-V7 regression audit.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2>11. Desktop &amp; Android Mobile Studio Screenshots (Camera Framing &amp; Scrub Angle Preservation)</h2>
+      <p class="sub">Primary→Mature (0% vs 100%) dual view, unclipped Concept-vs-3D split mode, &lt;0.5° custom orbit angle preservation across 0%→50%→100% scrubbing, and 412×915 Android mobile.</p>
+      <a href="./v7-studio-desktop-and-mobile.jpg" target="_blank">
+        <img class="sheet-img" src="./v7-studio-desktop-and-mobile.jpg" alt="V7 Desktop and Mobile Studio Screenshots" />
+      </a>
+    </section>
+  </div>
+</body>
+</html>

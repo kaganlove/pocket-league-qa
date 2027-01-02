@@ -1,0 +1,61 @@
+[
+  {
+    "file": "Rill-Juvenile.glb",
+    "triangles": 161032,
+    "joints": 18,
+    "clips_seconds": {
+      "Idle": 4.0,
+      "Curious": 3.0,
+      "Paddle": 2.0
+    },
+    "morphs": {
+      "01_Face": [
+        "Blink"
+      ]
+    }
+  },
+  {
+    "file": "Rill-Power-Swim.glb",
+    "triangles": 238406,
+    "joints": 18,
+    "clips_seconds": {
+      "Idle": 4.0,
+      "Curious": 3.0,
+      "Paddle": 2.0
+    },
+    "morphs": {
+      "01_Face": [
+        "Blink"
+      ]
+    }
+  },
+  {
+    "file": "Rill-Tideform.glb",
+    "triangles": 216304,
+    "joints": 18,
+    "clips_seconds": {
+      "Idle": 4.0,
+      "Curious": 3.0,
+      "Paddle": 2.0,
+      "EvolvePower": 4.0
+    },
+    "morphs": {
+      "00_Body": [
+        "Power"
+      ],
+      "01_Face": [
+        "Power",
+        "Blink"
+      ],
+      "02_Gill_fans": [
+        "Power"
+      ],
+      "04_Dorsal_fins": [
+        "Power"
+      ],
+      "05_Scutes_and_claws": [
+        "Power"
+      ]
+    }
+  }
+]

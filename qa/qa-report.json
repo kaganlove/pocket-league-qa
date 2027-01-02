@@ -1,0 +1,357 @@
+{
+  "project": "Pocket League V7 — Character Art Production and Evolution Differentiation",
+  "milestone": "V7 Rill Character Art & 4-Hero Secondary Maturation Benchmark — Stopped for Owner Review",
+  "buildId": "pl-v7-rill-1c7a806",
+  "commitHash": "1c7a806",
+  "v6BaselineCommit": "41180e7",
+  "v5BaselineCommit": "b207635",
+  "timestamp": "2026-12-31T07:06:15.843Z",
+  "technicalAssessment": {
+    "modelLoadStatus": {
+      "status": "PASS",
+      "summary": "11/11 V7 sculpted GLBs + V5/V6 archived baselines loaded with 0 console errors and 0 HTTP failures."
+    },
+    "renderExecutionStatus": {
+      "status": "PASS",
+      "summary": "2048x2048 Subsurface-Tinted Soft-Matte PBR (roughness 0.76-0.85), Neutral Clay, Wireframe, and True 100% Unlit Solid Black Silhouette verified across all 11 V7 forms."
+    },
+    "cameraFramingAndScrubStatus": {
+      "status": "PASS",
+      "summary": "Auto-reframe on creature/stage/preset verified; maturation scrubbing 0%->25%->50%->75%->100% preserved custom orbited azimuth (-66.37 deg) with 0.330 deg drift (<0.5 deg); Concept-vs-3D split ResizeObserver + Primary->Mature (0% vs 100%) + Android 412x915 (0px overflow) verified.",
+      "customOrbitedAzimuthDeg": -66.37,
+      "maxScrubAzimuthDriftDeg": 0.3299999999999983
+    },
+    "geometryAndScaleIntegrityStatus": {
+      "status": "PASS",
+      "summary": "All 11 V7 GLBs embed 2048x2048 UV Albedo + Raycast-AO + ORM maps, 1024x1024 layered catchlight irises, 11 shape keys (6 branch morphs + 5 facial emotions), zeroed default morph weights, and Juvenile canonical height (0.51m standing / 0.74m full tail-tip bbox).",
+      "juvenileHeaderPill": "Standing 0.51m · Length 1.19m",
+      "juvenileLiveHeightM": 0.74,
+      "glbAudits": [
+        {
+          "file": "rill-juvenile.glb",
+          "sizeKB": 13294,
+          "meshCount": 5,
+          "primitiveCount": 5,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-tideform.glb",
+          "sizeKB": 16488,
+          "meshCount": 8,
+          "primitiveCount": 8,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-skyform.glb",
+          "sizeKB": 16798,
+          "meshCount": 7,
+          "primitiveCount": 7,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-swiftform.glb",
+          "sizeKB": 12560,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-titanform.glb",
+          "sizeKB": 18018,
+          "meshCount": 8,
+          "primitiveCount": 8,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-guardianform.glb",
+          "sizeKB": 13256,
+          "meshCount": 5,
+          "primitiveCount": 5,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-harmonyform.glb",
+          "sizeKB": 12020,
+          "meshCount": 5,
+          "primitiveCount": 5,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-swim-swim.glb",
+          "sizeKB": 8564,
+          "meshCount": 7,
+          "primitiveCount": 7,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-swim-power.glb",
+          "sizeKB": 9064,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-power-power.glb",
+          "sizeKB": 10016,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-power-swim.glb",
+          "sizeKB": 9535,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        }
+      ]
+    },
+    "animationAndDeformationStatus": {
+      "status": "PASS",
+      "summary": "Verified Idle, Smooth Blink, Happy, Curious, Content, Tired expressions + 50% intermediate secondary morph animated locomotion on Swim/Power & Power/Swim + 1225972-byte MP4."
+    },
+    "mathAndReachabilityStatus": {
+      "status": "PASS",
+      "summary": "12/12 Vitest evolution unit tests passed; all 36/36 ordered primary/secondary combinations remain deterministically reachable under 20 juvenile + 40 adult point budgets."
+    }
+  },
+  "artisticSelfReview": {
+    "ownerApprovalStatus": "AWAITING_OWNER_V7_REVIEW",
+    "approvedDesignsCount": 0,
+    "strengthsAchievedInV7": [
+      "Rill Juvenile Hero Appeal: Higher rounded forehead dome (`crown_dome_boost`), fuller cheeks, recessed almond eye sockets with soft upper/lower eyelid folds, 1024x1024 layered sapphire-cerulean catchlight irises, 4 distinct emotion morphs (Happy, Curious, Content, Tired), organically tapered shoulder-to-paw limbs with concave-scalloped interdigital toe webbing, 42-degree swept veined petal gills, and a seamlessly fused 3D S-curved crescent fin tail.",
+      "Six Clearly Differentiated Primary Silhouettes: Tideform (low horizontal swimmer with wrist-faired fan flippers), Skyform (2.33m 3-tier petal-feather wingspan), Swiftform (lean cursorial quadruped with spring-loaded hindlegs), Titanform (broad upright nonhuman amphibian brawler with continuous throat-to-belly plastron), Guardianform (low wide moss-and-bronze scuted dome), and Harmonyform (poised quadrupedal lotus-fawn with 7-plume peony tail) are each immediately distinguishable as flat black silhouettes.",
+      "Four Sculpted Mature Benchmarks with 5+ Region Continuous Maturation: Swim/Swim (2.56m elongated pelagic tail + twin aqua crown horns + expanded dorsal sail + lateral keels), Swim/Power (deepened horizontal swimmer chest + stout 4-clawed paws + overlapping copper-bronze shoulder/forearm/spine scales), Power/Power (1.24m colossus mass + triple amber-tipped mineral crown + enlarged obsidian scutes), and Power/Swim (nonhuman storm-teal upright frame + wide webbed seafoam hands + tall aquatic rudder tail) each transform silhouette, proportions, and dual 2048x2048 textures smoothly across 0%, 25%, 50%, 75%, and 100%."
+    ],
+    "candidRemainingLimitations": [
+      "Procedural/Cage Sculpt Fidelity vs. Hand-Brushed ZBrush Micro-Sculpting: While V7 eliminates V6 flat heads, tube limbs, and seam steps using OpenVDB fusion, corrective smoothing, and Catmull-Clark botanical cages, fine organic micro-asymmetry (such as hand-carved skin creases around individual toe knuckles, subtle mouth-corner dimples at extreme smile angles, and irregular hand-painted scale wear) remains slightly cleaner/more symmetrical than a manually brushed ZBrush figurine.",
+      "Remaining 32 Secondary Combinations Are Labeled Provisional Morph Previews: Only the 4 V7 mature hero benchmarks (Swim/Swim, Swim/Power, Power/Power, Power/Swim) have dedicated sculpted 100% hero endpoints and baked 2048x2048 secondary textures; the other 32 Rill matrix outcomes are transparently badged as \"Provisional Morph Preview\" pending owner sign-off on the V7 benchmark.",
+      "11-Bone Studio Evaluation Rig vs. Full Production IK/Spline Rig: The 11-bone skeletal rig + 11 blendshapes cleanly evaluates idle breathing, head tilts, 5 facial expressions, wing beats, and basic walk cycles without detached parts, whereas full game locomotion will benefit from multi-bone spline tail chains, IK foot planting, and individual finger curl bones.",
+      "Scope Discipline Maintained: Sprig, Tuff, the remaining 108-form roster, and gameplay systems remain untouched pending Owner review of the V7 Rill benchmark."
+    ]
+  },
+  "dimensions": {
+    "modelLoadStatus": {
+      "status": "PASS",
+      "summary": "11/11 V7 sculpted GLBs + V5/V6 archived baselines loaded with 0 console errors and 0 HTTP failures."
+    },
+    "renderExecutionStatus": {
+      "status": "PASS",
+      "summary": "2048x2048 Subsurface-Tinted Soft-Matte PBR (roughness 0.76-0.85), Neutral Clay, Wireframe, and True 100% Unlit Solid Black Silhouette verified across all 11 V7 forms."
+    },
+    "cameraFramingAndScrubStatus": {
+      "status": "PASS",
+      "summary": "Auto-reframe on creature/stage/preset verified; maturation scrubbing 0%->25%->50%->75%->100% preserved custom orbited azimuth (-66.37 deg) with 0.330 deg drift (<0.5 deg); Concept-vs-3D split ResizeObserver + Primary->Mature (0% vs 100%) + Android 412x915 (0px overflow) verified.",
+      "customOrbitedAzimuthDeg": -66.37,
+      "maxScrubAzimuthDriftDeg": 0.3299999999999983
+    },
+    "geometryAndScaleIntegrityStatus": {
+      "status": "PASS",
+      "summary": "All 11 V7 GLBs embed 2048x2048 UV Albedo + Raycast-AO + ORM maps, 1024x1024 layered catchlight irises, 11 shape keys (6 branch morphs + 5 facial emotions), zeroed default morph weights, and Juvenile canonical height (0.51m standing / 0.74m full tail-tip bbox).",
+      "juvenileHeaderPill": "Standing 0.51m · Length 1.19m",
+      "juvenileLiveHeightM": 0.74,
+      "glbAudits": [
+        {
+          "file": "rill-juvenile.glb",
+          "sizeKB": 13294,
+          "meshCount": 5,
+          "primitiveCount": 5,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-tideform.glb",
+          "sizeKB": 16488,
+          "meshCount": 8,
+          "primitiveCount": 8,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-skyform.glb",
+          "sizeKB": 16798,
+          "meshCount": 7,
+          "primitiveCount": 7,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-swiftform.glb",
+          "sizeKB": 12560,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-titanform.glb",
+          "sizeKB": 18018,
+          "meshCount": 8,
+          "primitiveCount": 8,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-guardianform.glb",
+          "sizeKB": 13256,
+          "meshCount": 5,
+          "primitiveCount": 5,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-harmonyform.glb",
+          "sizeKB": 12020,
+          "meshCount": 5,
+          "primitiveCount": 5,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-swim-swim.glb",
+          "sizeKB": 8564,
+          "meshCount": 7,
+          "primitiveCount": 7,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-swim-power.glb",
+          "sizeKB": 9064,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-power-power.glb",
+          "sizeKB": 10016,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        },
+        {
+          "file": "rill-power-swim.glb",
+          "sizeKB": 9535,
+          "meshCount": 6,
+          "primitiveCount": 6,
+          "textureCount": 4,
+          "maxMorphTargets": 11,
+          "hasUV": true,
+          "hasTextures": true,
+          "hasV6Material": true,
+          "defaultMorphWeightsZeroed": true
+        }
+      ]
+    },
+    "animationAndDeformationStatus": {
+      "status": "PASS",
+      "summary": "Verified Idle, Smooth Blink, Happy, Curious, Content, Tired expressions + 50% intermediate secondary morph animated locomotion on Swim/Power & Power/Swim + 1225972-byte MP4."
+    },
+    "mathAndReachabilityStatus": {
+      "status": "PASS",
+      "summary": "12/12 Vitest evolution unit tests passed; all 36/36 ordered primary/secondary combinations remain deterministically reachable under 20 juvenile + 40 adult point budgets."
+    },
+    "artisticBenchmarkApprovalStatus": {
+      "status": "AWAITING_OWNER_V7_REVIEW",
+      "summary": "Reported separately from technical QA: 11 sculpted V7 Rill hero models await explicit Owner visual review (0/108 marked approved_design)."
+    }
+  },
+  "galleryCellsVerified": 43
+}
